@@ -19,4 +19,7 @@ public class juego {
         this.titulo = titulo;
         this.plataforma = plataforma;
     }
+    public void mostrarInfo() {
+        System.out.println("Juego: " + titulo + "Plataforma: " + plataforma);
+    }
 }
