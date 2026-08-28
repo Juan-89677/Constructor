@@ -15,5 +15,7 @@ public class Constructores {
         juego1.mostrarInfo();
         juego juego2 = new juego("Minecraft", "PC");
         juego2.mostrarInfo();
+        juego juego3 = new juego("Halo Infinite", "Xbox");
+        juego3.mostrarInfo();
     }
 }
