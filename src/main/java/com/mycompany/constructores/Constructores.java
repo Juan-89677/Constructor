@@ -13,5 +13,7 @@ public class Constructores {
     public static void main(String[] args) {
         juego juego1 = new juego();
         juego1.mostrarInfo();
+        juego juego2 = new juego("Minecraft", "PC");
+        juego2.mostrarInfo();
     }
 }
