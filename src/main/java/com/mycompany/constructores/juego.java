@@ -20,6 +20,6 @@ public class juego {
         this.plataforma = plataforma;
     }
     public void mostrarInfo() {
-        System.out.println("Juego: " + titulo + "Plataforma: " + plataforma);
+        System.out.println("-> Juego: " + titulo + " | Plataforma: " + plataforma);
     }
 }
