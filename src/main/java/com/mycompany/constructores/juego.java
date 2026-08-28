@@ -11,15 +11,17 @@ package com.mycompany.constructores;
 public class juego {
     String titulo;
     String plataforma;
+    double precio;
     public juego () {
     this.titulo = "GTA VI";
     this.plataforma = "PC";
-    }
-    public juego(String titulo, String plataforma) {
+    this.precio = 99.99;    }
+    public juego(String titulo, String plataforma, double precio) {
         this.titulo = titulo;
         this.plataforma = plataforma;
+        this.precio = precio;
     }
     public void mostrarInfo() {
-        System.out.println("-> Juego: " + titulo + " | Plataforma: " + plataforma);
+        System.out.println(" Juego: " + titulo + "  Plataforma: " + plataforma + "Precio: " + precio);
     }
 }

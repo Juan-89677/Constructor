@@ -11,11 +11,11 @@ package com.mycompany.constructores;
 public class Constructores {
 
     public static void main(String[] args) {
-        juego juego1 = new juego();
-        juego1.mostrarInfo();
-        juego juego2 = new juego("Minecraft", "PC");
-        juego2.mostrarInfo();
-        juego juego3 = new juego("Halo Infinite", "Xbox");
-        juego3.mostrarInfo();
+      juego juego1 = new juego();
+      juego1.mostrarInfo();
+      juego juego2 = new juego("Minecraft", "PC", 29.99);
+      juego2.mostrarInfo();
+      juego juego3 = new juego("Halo Infinite", "Xbox", 59.99);
+      juego3.mostrarInfo();
     }
 }
