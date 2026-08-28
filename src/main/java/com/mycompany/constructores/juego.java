@@ -15,4 +15,8 @@ public class juego {
     this.titulo = "Sin nombre";
     this.plataforma = "PC";
     }
+    public juego(String titulo, String plataforma) {
+        this.titulo = titulo;
+        this.plataforma = plataforma;
+    }
 }
