@@ -11,4 +11,8 @@ package com.mycompany.constructores;
 public class juego {
     String titulo;
     String plataforma;
+    public juego () {
+    this.titulo = "Sin nombre";
+    this.plataforma = "PC";
+    }
 }
