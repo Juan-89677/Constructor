@@ -12,7 +12,7 @@ public class juego {
     String titulo;
     String plataforma;
     public juego () {
-    this.titulo = "Sin nombre";
+    this.titulo = "GTA VI";
     this.plataforma = "PC";
     }
     public juego(String titulo, String plataforma) {
